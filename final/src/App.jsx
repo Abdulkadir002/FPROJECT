@@ -139,7 +139,7 @@ function App() {
         <>
           <nav className="navbar">
             <div className="navbar-brand">
-              <h1>IMS - Inventory Management System</h1>
+              <h1>HGM BUSINESS SOLUTIONS</h1>
             </div>
             <ul className="nav-menu">
               <li>

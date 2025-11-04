@@ -45,7 +45,7 @@ export default function AlertsManagement({ alerts, onResolveAlert }) {
           <h2>Resolved Alerts ({resolvedAlerts.length})</h2>
           {resolvedAlerts.length > 0 ? (
             <div className="alerts-list">
-              {resolvedAlerts.slice(0, 10).map((alert) => (
+              {resolvedAlerts.slice(0, 2).map((alert) => (
                 <div key={alert.id} className="alert-card resolved">
                   <div className="alert-icon">✓</div>
                   <div className="alert-content">
@@ -70,7 +70,7 @@ export default function AlertsManagement({ alerts, onResolveAlert }) {
           <div className="setting-item">
             <label>Low Stock Threshold</label>
             <div className="setting-value">
-              <span>Default: 10 units</span>
+              <span>Default: 2 units</span>
               <p className="description">Alert is triggered when product quantity falls below this value</p>
             </div>
           </div>

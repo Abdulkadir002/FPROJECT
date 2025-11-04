@@ -17,8 +17,8 @@ body {
 
 .navbar {
   /* changed gradient to navy blue and white scheme */
-  background: linear-gradient(135deg, #001f3f 0%, #003d7a 100%);
-  color: white;
+  background: linear-gradient(135deg, #0A4A33 100%, #C29B2F 100%);
+  color: #F3E9D2;
   padding: 0 30px;
   display: flex;
   justify-content: space-between;
