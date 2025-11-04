@@ -17,7 +17,7 @@
 
 .form-section,
 .summary-section {
-  background: white;
+  background: #F3E9D2;
   padding: 25px;
   border-radius: 10px;
   box-shadow: 0 2px 8px rgba(0, 31, 63, 0.1);
@@ -90,8 +90,9 @@
 .form-group textarea:focus {
   outline: none;
   border-color: #003d7a;
-  box-shadow: 0 0 8px rgba(0, 31, 63, 0.15);
-  background-color: #f5f7fb;
+  box-shadow: #F3E9D2;
+  background-color: #F3E9D2;
+  color: #000000;
 }
 
 .product-info {

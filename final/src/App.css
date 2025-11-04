@@ -57,7 +57,7 @@ body {
 .nav-menu li a.active {
   background: rgba(255, 255, 255, 0.15);
   border-bottom-color: white;
-  color: white;
+  color: #C29B2F;
 }
 
 .nav-menu li a.logout {
@@ -71,7 +71,7 @@ body {
 
 .main-content {
   flex: 1;
-  background-color: #f8f9fa;
+  background-color: #F3E9D2;
   min-height: calc(100vh - 70px);
 }
 

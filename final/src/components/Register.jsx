@@ -1,4 +1,4 @@
-"use client"
+//"use client"
 
 import { useState } from "react"
 import "./Auth.css"
@@ -46,7 +46,7 @@ export default function Register({ onRegister, onSwitchToLogin }) {
   return (
     <div className="auth-container">
       <div className="auth-box">
-        <h1>Inventory Management System</h1>
+        <h1>HGM BUSINESS SOLUTION</h1>
         <h2>Register</h2>
         <form onSubmit={handleSubmit}>
           {error && <div className="error-message">{error}</div>}
