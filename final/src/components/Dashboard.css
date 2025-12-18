@@ -3,7 +3,7 @@
 }
 
 .dashboard h1 {
-  color: #333;
+  color: #ff8c00;
   margin-bottom: 30px;
   font-size: 28px;
 }
@@ -109,6 +109,7 @@
 .transaction-table {
   width: 100%;
   border-collapse: collapse;
+  color: #000000;
 }
 
 .transaction-table th {
@@ -126,7 +127,7 @@
 
 .transaction-table tr.in .type-badge {
   background: #d4edda;
-  color: #155724;
+  color: #000000;
   padding: 4px 8px;
   border-radius: 4px;
   font-weight: 600;
@@ -135,7 +136,7 @@
 
 .transaction-table tr.out .type-badge {
   background: #f8d7da;
-  color: #721c24;
+  color: #000000;
   padding: 4px 8px;
   border-radius: 4px;
   font-weight: 600;

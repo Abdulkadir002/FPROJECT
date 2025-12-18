@@ -2,6 +2,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  width: 100%;
 }
 
 body {
@@ -22,7 +23,7 @@ body {
   padding: 0 30px;
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  /* align-items: center; */
   box-shadow: 0 2px 8px rgba(0, 31, 63, 0.2);
 }
 
